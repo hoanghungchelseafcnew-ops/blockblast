@@ -53,8 +53,19 @@ abstract final class AdUnitIds {
   // không có quảng cáo ở bản phát hành; game vẫn chạy bình thường (BR2.4).
   // ID ứng dụng AdMob thật cũng phải thay trong AndroidManifest.xml và
   // Info.plist.
-  static const AdNetworkIds _admobReleaseAndroid = AdNetworkIds();
-  static const AdNetworkIds _admobReleaseIos = AdNetworkIds();
+  static const AdNetworkIds _admobReleaseAndroid = AdNetworkIds(
+    appId: 'ca-app-pub-4808661006538664~7379049023',
+    interstitialId: 'ca-app-pub-4808661006538664/4573369394',
+    rewardedId: 'ca-app-pub-4808661006538664/8508297860',
+    bannerId: 'ca-app-pub-4808661006538664/6860174275',
+  );
+
+  static const AdNetworkIds _admobReleaseIos = AdNetworkIds(
+    appId: 'ca-app-pub-4808661006538664~2920929266',
+    interstitialId: 'ca-app-pub-4808661006538664/3861429667',
+    rewardedId: 'ca-app-pub-4808661006538664/6804333953',
+    bannerId: 'ca-app-pub-4808661006538664/8321042715',
+  );
 
   // TODO(release): Unity Ads không có game ID thử công khai. Điền game ID
   // và placement ID của bạn; khi chạy bản debug, SDK Unity tự ở chế độ thử.
@@ -63,8 +74,19 @@ abstract final class AdUnitIds {
 
   // TODO(release): điền SDK key và ad unit ID của AppLovin MAX. AppLovin
   // không có ID thử công khai; bật chế độ thử trong bảng điều khiển MAX.
-  static const AdNetworkIds _applovinAndroid = AdNetworkIds();
-  static const AdNetworkIds _applovinIos = AdNetworkIds();
+  static const AdNetworkIds _applovinAndroid = AdNetworkIds(
+    appId :"ne3OOlo2qaKUTm0q7ml9rb1RTtUy-nlKp6AzHGB_mrJVuikQ02kmJhcCNcIsbEfB5RRIsJCf4xGGGmxb6IPCdo",
+    interstitialId: '374c69203b68ee7d',
+    rewardedId: 'd327834a2872bb16',
+    bannerId: 'faa3d60e6e5a02f8',
+  );
+
+  static const AdNetworkIds _applovinIos = AdNetworkIds(
+    appId :"ne3OOlo2qaKUTm0q7ml9rb1RTtUy-nlKp6AzHGB_mrJVuikQ02kmJhcCNcIsbEfB5RRIsJCf4xGGGmxb6IPCdo",
+  interstitialId: 'ffddc87dc50e7c12',
+  rewardedId: 'f01c29a2da766f0b',
+  bannerId: '0c147efdf1f3bdd1',
+  );
 
   static bool get _ios => !kIsWeb && Platform.isIOS;
 

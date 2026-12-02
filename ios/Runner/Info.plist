@@ -48,7 +48,7 @@
 		<!-- AdMob: ID ứng dụng thử của Google (u1-ads-core, BR5.2).
 		     TODO(release): thay bằng ID ứng dụng AdMob thật trước khi phát hành. -->
 		<key>GADApplicationIdentifier</key>
-		<string>ca-app-pub-3940256099942544~1458002511</string>
+		<string>ca-app-pub-4808661006538664~2920929266</string>
 		<key>NSUserTrackingUsageDescription</key>
 		<string>This lets us show you ads that are more relevant to you.</string>
 		<!-- Danh sách SKAdNetwork tối thiểu cho AdMob. Bổ sung danh sách của Unity

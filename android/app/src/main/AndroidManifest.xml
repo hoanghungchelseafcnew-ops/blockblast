@@ -36,7 +36,7 @@
              thiếu mục này thì SDK AdMob làm ứng dụng dừng lúc khởi động. -->
         <meta-data
             android:name="com.google.android.gms.ads.APPLICATION_ID"
-            android:value="ca-app-pub-3940256099942544~3347511713" />
+            android:value="ca-app-pub-4808661006538664~7379049023" />
     </application>
     <!-- Required to query activities that can process text, see:
          https://developer.android.com/training/package-visibility and

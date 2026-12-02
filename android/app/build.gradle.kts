@@ -31,11 +31,22 @@ android {
         versionName = flutter.versionName
     }
 
+    signingConfigs {
+        create("release") {
+            // Lưu ý: Dùng getProperty và dấu ngoặc kép ""
+            keyAlias = "upload"
+            keyPassword = "123456"
+            storeFile = file("D:/Project/BlockBlast/Upload/jks_pass_123456/upload-keystore.jks")
+            storePassword = "123456"
+        }
+    }
+
     buildTypes {
-        release {
-            // TODO: Add your own signing config for the release build.
-            // Signing with the debug keys for now, so `flutter run --release` works.
-            signingConfig = signingConfigs.getByName("debug")
+        getByName("release") {
+            // Gán chữ ký release vừa tạo ở trên
+            signingConfig = signingConfigs.getByName("release")
+            isMinifyEnabled = true
+            isShrinkResources = true
         }
     }
 }
