@@ -1,0 +1,29 @@
+1. Lỗi lúc build
+Hãy làm theo cách này, nếu build file release hoặc chạy release bị sai ở chỗ isar_flutter_libs
+--------->Go to your project and open External Libraries → Flutter Plugins → isar_flutter_libs-3.1.0+1 → android → build.gradle. Then, set the compileSdkVersion to 35 in isar_flutter_libs."
+
+
+Checklist:
+1. Android
+	Appname - done
+	Desc short, desc long - done
+	Screenshot - done
+	512x512 - done
+	1024x500 - done
+	Production id ads - done
+		Project id : 
+		Banner : 
+		Inter : 
+		Reward : 
+		
+	Policy - Done: https://docs.google.com/document/d/1NEFgt9ViYnqDSA14RM86PiMj1qZ4n1lIj110Qh5dMlc/edit?usp=sharing
+	Gen keystore - done
+	Build aab
+	
+2. IOS
+	Production id ads - done
+		Project id : 
+		Banner : 
+		Inter : 
+		Reward : 
+	privacy url - Done : https://docs.google.com/document/d/1NmpKlEb0ytvoDgmdDj70gHvVvuEZvMmQS-YYB-rrfKU/edit?usp=sharing
